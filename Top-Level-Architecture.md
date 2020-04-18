@@ -1,0 +1,1 @@
+![breakdown](https://github.com/phase4space/payload-dmt/raw/master/doc/images/structural_breakdown.png)
