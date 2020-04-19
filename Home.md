@@ -4,3 +4,25 @@ You can find links to documentation on various topics of the project on the side
 
 The program proposal can be viewed here:
 [P4XT Digital Multiplexing Transponder Project - Program Proposal](https://openresearch.institute/wp-content/uploads/sites/10/2020/01/p4xt_proposal.pdf)
+
+### Intro and Objectives
+
+[Project Introduction](Project-Introduction)
+
+[Objectives](Objectives)
+
+### System Architecture
+
+[Top Level Architecture](Top-Level-Architecture)
+
+[Dataflow Architecture](Dataflow-Architecture)
+
+[Link Budget](Link-Budget)
+
+### Detailed Architecture
+
+[Uplink Architecture](Uplink-Architecture)
+
+[Downlink Architecture](Downlink-Architecture)
+
+[DVB S2(X) Modulator Architecture](DVB-S2(X)-Modulator-Architecture)
